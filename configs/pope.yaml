@@ -1,0 +1,16 @@
+dataset: pope
+
+model:
+  type: deepseek
+  name: deepseek-ai/deepseek-vl2-tiny
+  max_new_tokens: 512
+
+paths:
+  annotation_file: /path/to/llava_pope_test.jsonl
+  image_root: /path/to/pope/val2014
+  output: outputs/deepseek/pope.json
+
+inference:
+  do_sample: false
+  use_cache: false
+

@@ -1,0 +1,15 @@
+dataset: pope
+
+model:
+  type: qwen
+  name: Qwen/Qwen2.5-VL-7B-Instruct
+  max_new_tokens: 128
+
+paths:
+  annotation_file: /path/to/llava_pope_test.jsonl
+  image_root: /path/to/pope/val2014
+  output: outputs/qwen/pope.json
+
+inference:
+  do_sample: false
+

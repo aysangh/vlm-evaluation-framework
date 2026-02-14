@@ -1,0 +1,16 @@
+dataset: mme
+
+model:
+  type: deepseek
+  name: deepseek-ai/deepseek-vl2-tiny
+  max_new_tokens: 512
+
+paths:
+  data_root: /path/to/mme/Your_Results
+  image_root: /path/to/mme/images
+  output: outputs/deepseek/mme
+
+inference:
+  do_sample: false
+  use_cache: false
+

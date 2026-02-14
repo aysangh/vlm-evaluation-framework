@@ -1,0 +1,19 @@
+dataset: textvqa
+
+model:
+  type: deepseek
+  name: deepseek-ai/deepseek-vl2-tiny
+  max_new_tokens: 512
+
+paths:
+  annotation_file: /path/to/TextVQA_0.5.1_val.json
+  image_root: /path/to/textvqa/train_images
+  output: outputs/deepseek/textvqa.json
+
+prompt:
+  short_answer: true
+
+inference:
+  do_sample: false
+  use_cache: false
+
